@@ -1,11 +1,35 @@
+# DarkusSurf
+
+<div align="center">
+
+![Language: Go](https://img.shields.io/badge/Language-Go-00ADD8?style=flat-square) ![Target: Windows / Linux](https://img.shields.io/badge/Target-Windows%20%2F%20Linux-5B6CFF?style=flat-square) ![Project: Privacy Toolkit](https://img.shields.io/badge/Project-Privacy%20Toolkit-5B6CFF?style=flat-square)
+
+*A Go desktop toolkit for Tor connectivity, selective routing, and network diagnostics.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Developer & Creator](#developer-creator)
+- [Overview](#overview)
+- [Features](#features)
+- [Screens and usage](#screens-and-usage)
+- [Build from source](#build-from-source)
+- [Privacy and limitations](#privacy-and-limitations)
+- [Responsible use and security](#responsible-use-and-security)
+- [Licensing and credits](#licensing-and-credits)
+- [Maintainer](#maintainer)
+
+---
+
 > A Go desktop toolkit for Tor connectivity, selective routing, and network diagnostics.
 
-<p align="center"><img src="ui/logo.png" width="140" alt="DarkusSurf logo"></p>
 <h1 align="center">DarkusSurf</h1>
-<p align="center"><strong>Privacy. Control. Anonymity.</strong></p>
-<p align="center">Independent Tor connection manager and network privacy toolkit</p>
 
-![Version](https://img.shields.io/badge/version-v0.4.0-8b5cf6) ![Status](https://img.shields.io/badge/status-development%20preview-orange) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-30303a)
 
 
 ## Developer & Creator
@@ -78,3 +102,7 @@ Use DarkusSurf on devices and networks where you have permission, in compliance 
 ## Licensing and credits
 
 The repository contains a proposed GPL-3.0 license for original DarkusSurf code; the maintainer must confirm licensing and artwork rights before public publication. Third-party components retain their own licenses. See [THIRD-PARTY.md](THIRD-PARTY.md) and the `licenses/` directory. The Tor Project and upstream component contributors retain their attribution and rights. No affiliation or endorsement is claimed.
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
