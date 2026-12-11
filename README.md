@@ -1,4 +1,4 @@
-# DarkusSurf
+<h1 align="center">DarkusSurf</h1>
 
 <div align="center">
 
