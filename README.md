@@ -1,3 +1,5 @@
+> A Go desktop toolkit for Tor connectivity, selective routing, and network diagnostics.
+
 <p align="center"><img src="ui/logo.png" width="140" alt="DarkusSurf logo"></p>
 <h1 align="center">DarkusSurf</h1>
 <p align="center"><strong>Privacy. Control. Anonymity.</strong></p>
