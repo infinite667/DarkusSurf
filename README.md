@@ -22,15 +22,15 @@
 - [Privacy and limitations](#privacy-and-limitations)
 - [Responsible use and security](#responsible-use-and-security)
 - [Licensing and credits](#licensing-and-credits)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > A Go desktop toolkit for Tor connectivity, selective routing, and network diagnostics.
 
 <h1 align="center">DarkusSurf</h1>
-
-
 
 ## Developer & Creator
 
@@ -103,6 +103,8 @@ Use DarkusSurf on devices and networks where you have permission, in compliance 
 
 The repository contains a proposed GPL-3.0 license for original DarkusSurf code; the maintainer must confirm licensing and artwork rights before public publication. Third-party components retain their own licenses. See [THIRD-PARTY.md](THIRD-PARTY.md) and the `licenses/` directory. The Tor Project and upstream component contributors retain their attribution and rights. No affiliation or endorsement is claimed.
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
